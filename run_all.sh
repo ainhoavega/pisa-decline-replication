@@ -32,7 +32,9 @@ Rscript scripts/effort_summary.R
 Rscript scripts/sobre3.R
 Rscript scripts/sobre_rapidas.R
 Rscript scripts/sobre3_noimp.R
+IMP=1 Rscript scripts/linking_error_share.R
 
 # 8. Numbers in the paper and figures
+Rscript scripts/descriptives.R > output/descriptives.txt
 Rscript scripts/paper_numbers.R > output/paper_numbers.txt
 Rscript scripts/figures.R

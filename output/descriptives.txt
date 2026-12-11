@@ -1,0 +1,8 @@
+2015 reference ( 35 OECD countries, senate weights), mathematics: mean 490.2 ; 90th percentile 610.2 
+Mathematics thresholds, 36 background groups: from 507.1 to 634.8 
+Native girl, language of the test at home, by parental education (1 = at most lower secondary, 3 = tertiary):
+   paredu3 threshold
+1:       1     540.8
+2:       2     583.7
+3:       3     618.9
+Appendix C: 2025 mathematics, mean of students with all characteristics observed minus mean of all students, median country: 9.1 

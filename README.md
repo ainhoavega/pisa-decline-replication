@@ -53,9 +53,10 @@ bash run_all.sh
 | 5. Reweighting decomposition | `scripts/dfl_imp.R`, `scripts/dfl_noimp.R` | `output/tables/dfl_*.csv` |
 | 6. Effort | `scripts/effort_means.R`, `scripts/effort_summary.R` | `output/tables/effort_*.csv` |
 | 7. Overperformance and D* | `scripts/sobre3.R`, `scripts/sobre_rapidas.R`, `scripts/sobre3_noimp.R` | `output/tables/sobre3_*.csv`, `conc3_imp.csv` |
-| 8. Paper numbers and figures | `scripts/paper_numbers.R`, `scripts/figures.R` | `output/paper_numbers.txt`, `figures/` |
+| 7b. Linking error of the share (Appendix D) | `scripts/linking_error_share.R` | `output/tables/linking_error_share_*.csv` |
+| 8. Paper numbers and figures | `scripts/descriptives.R`, `scripts/paper_numbers.R`, `scripts/figures.R` | `output/descriptives.txt`, `output/paper_numbers.txt`, `figures/` |
 
-Steps 2, 5 and 7 take several hours each; the rapid-guessing step takes a few minutes per cycle. The output tables of steps 3 to 7 are included in `output/`, so step 8 runs without the microdata.
+The output tables of steps 3 to 7 are included in `output/`, so `paper_numbers.R` and `figures.R` run without the microdata (`descriptives.R` needs it).
 
 ## Where each result comes from
 
@@ -68,7 +69,7 @@ Steps 2, 5 and 7 take several hours each; the rapid-guessing step takes a few mi
 | Figure 3, Table 4 | `output/tables/sobre3_imp.csv`, `conc3_imp.csv`, `table4_countries.csv` | `sobre3.R`, `paper_numbers.R` |
 | Table 3 | `sobre3_imp.csv` (rows `excluidas = paredu3`: without parental education), `sobre3_imp_sin_rapidos.csv`, `sobre3_noimp.csv`, `dfl_*_noimp_*.csv` | `sobre3.R`, `sobre_rapidas.R`, `sobre3_noimp.R`, `dfl_noimp.R` |
 
-`output/paper_numbers.txt` prints every number cited in the text, grouped by table and section.
+`output/paper_numbers.txt` prints the numbers cited in the text, grouped by table and section; `output/descriptives.txt` adds the 2015 reference mean and 90th percentile, the mathematics thresholds (Overperformance and its concentration in schools) and the complete-case gap of Appendix C.
 
 ## Methods in the code
 
