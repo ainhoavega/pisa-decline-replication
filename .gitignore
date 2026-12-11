@@ -1,0 +1,8 @@
+data_raw/
+data/arm
+data/arm_imp
+data/raw_parquet
+output/rapid/*_students.csv.gz
+*.log
+.Rhistory
+.RData

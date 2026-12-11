@@ -1,0 +1,6 @@
+Package: arrow
+Version: 0.0.1
+Title: Shim parquet via RDS
+Description: Local substitute: write_parquet saves RDS; read_parquet reads RDS or real parquet via python.
+License: MIT
+Imports: data.table
