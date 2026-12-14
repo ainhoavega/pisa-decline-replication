@@ -1,0 +1,5 @@
+muestra,k,corr,ic95_inf,ic95_sup,p
+"PIRLS, all OECD",24,0.677,0.376,0.849,0
+"PIRLS, without delayed assessment",19,0.635,0.254,0.845,0.003
+"PIRLS, without delayed assessment and England",18,0.597,0.18,0.832,0.009
+Difference reading - mathematics,,0.729,0.23,1.172,0.011

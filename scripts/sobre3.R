@@ -4,7 +4,8 @@
 if (!nzchar(Sys.getenv("FUNCAS_ROOT"))) Sys.setenv(FUNCAS_ROOT = getwd()); setwd(Sys.getenv("FUNCAS_ROOT")); source("R/15_concentracion.R")
 suf <- Sys.getenv("SUF", ""); f_s <- sprintf("output/tables/sobre3_imp%s.csv", suf); f_c <- sprintf("output/tables/conc3_imp%s.csv", suf)
 leer <- function(f) if (file.exists(f)) fread(f, colClasses = list(character = "excluidas")) else data.table()
-S <- leer(f_s); C <- leer(f_c)
+fresh <- Sys.getenv("FORCE") == "1"   # FORCE=1 starts from scratch; otherwise resumes the missing domain-cycle pairs
+S <- if (fresh) data.table() else leer(f_s); C <- if (fresh) data.table() else leer(f_c)
 hecho <- function(X, dom, y, ex) nrow(X) > 0 && nrow(X[dominio == dom & ciclo == y & excluidas == ex]) > 0
 doms <- strsplit(Sys.getenv("DOMS", "scie,math,read"), ",")[[1]]
 hacer_conc <- Sys.getenv("CONC", "1") == "1"

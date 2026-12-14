@@ -9,7 +9,7 @@ sobre_pais_rap <- function(ciclo, ref, dominio, letra, k = 0.5, excluir = NULL) 
   f[, clave := paste(CNT, as.integer(CNTSTUID))][, rap := n_rapid / n_items]
   d[, rap := f$rap[match(paste(cnt, as.integer(id_alu)), f$clave)]]
   d[, rapido := !is.na(rap) & rap >= UMBRAL_RAP]
-  excl <- d[, .(pct_excluidos = weighted.mean(rapido, w)), by = cnt]
+  excl <- d[, .(pct_excluidos = weighted.mean(rapido, w), pct_excluidos_tomaron = weighted.mean(rapido[!is.na(rap)], w[!is.na(rap)])), by = cnt]   # all students; students given items in the domain
   d <- d[rapido == FALSE]
   I <- indicador_sobre(d, ref, dominio, excluir)
   Wmat <- as.matrix(d[, ..Wr]); w <- d$w

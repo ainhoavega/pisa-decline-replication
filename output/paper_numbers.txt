@@ -2,7 +2,7 @@
 ========== Table 1 and Figure 1: PISA against TIMSS and PIRLS (OECD countries) ==========
                                      par  k media_IEA ee_media_IEA media_PISA ee_media_PISA signif_IEA signif_PISA   corr ic95_fisher_inf ic95_fisher_sup fiab_IEA fiab_PISA corr_desatenuada
 1: Mathematics: TIMSS grade 8, 2019-2023 17    -7.471        1.131    -22.062         2.719          7          15 -0.052          -0.520           0.440    0.876     0.916           -0.058
-2:     Science: TIMSS grade 8, 2019-2023 17    -7.176        1.112     -2.433         2.675          7           6  0.364          -0.141           0.719    0.801     0.870            0.436
+2:     Science: TIMSS grade 8, 2019-2023 17    -7.176        1.112     -2.433         4.836          7           5  0.364          -0.141           0.719    0.801     0.870            0.436
 3:              Reading: PIRLS 2016-2021 24    -9.583        0.730    -27.302         1.980         16          23  0.677           0.376           0.849    0.858     0.937            0.755
 All participating countries:
                                      par  k  corr
@@ -21,203 +21,235 @@ Mathematics, selected countries:
 ========== Table 2: reweighting decomposition 2015-2025, OECD average ==========
 spec: sinpared (sinpared = demographic; main = with parental education)
     dominio estadistico est_composicion est_estructura est_total se_composicion se_estructura se_total
- 1:    math     bajo_n2            0.01           0.08      0.09           0.00          0.00     0.00
- 2:    math       media           -2.09         -19.73    -21.82           0.12          0.58     0.60
- 3:    math         p10           -2.48         -25.37    -27.85           0.23          0.82     0.84
- 4:    math         p90           -1.21         -12.25    -13.47           0.19          0.84     0.84
- 5:    read     bajo_n2            0.01           0.09      0.10           0.00          0.00     0.00
- 6:    read       media           -2.89         -24.71    -27.60           0.14          0.61     0.63
- 7:    read         p10           -3.93         -30.96    -34.88           0.31          0.98     1.03
- 8:    read         p90           -1.63         -16.15    -17.78           0.18          0.81     0.82
- 9:    scie     bajo_n2            0.01           0.02      0.03           0.00          0.00     0.00
-10:    scie       media           -3.00          -3.91     -6.92           0.13          0.58     0.60
-11:    scie         p10           -3.80         -10.27    -14.07           0.28          0.84     0.86
-12:    scie         p90           -1.68           1.85      0.16           0.17          0.79     0.80
+ 1:    math     bajo_n2            0.01           0.08      0.09           0.00          3.00     3.00
+ 2:    math       media           -2.16         -19.66    -21.82           0.12          3.06     3.06
+ 3:    math         p10           -2.59         -25.26    -27.85           0.23          3.11     3.11
+ 4:    math         p90           -1.25         -12.21    -13.47           0.19          3.11     3.11
+ 5:    read     bajo_n2            0.01           0.09      0.10           0.00          3.79     3.79
+ 6:    read       media           -2.96         -24.64    -27.60           0.15          3.84     3.84
+ 7:    read         p10           -4.03         -30.85    -34.88           0.31          3.92     3.93
+ 8:    read         p90           -1.65         -16.13    -17.78           0.18          3.88     3.88
+ 9:    scie     bajo_n2            0.01           0.02      0.03           0.00          3.03     3.03
+10:    scie       media           -3.09          -3.83     -6.92           0.13          3.09     3.09
+11:    scie         p10           -3.92         -10.15    -14.07           0.29          3.15     3.15
+12:    scie         p90           -1.72           1.88      0.16           0.17          3.14     3.14
 spec: main (sinpared = demographic; main = with parental education)
     dominio estadistico est_composicion est_estructura est_total se_composicion se_estructura se_total
- 1:    math     bajo_n2            0.00           0.09      0.09           0.00          0.00     0.00
- 2:    math       media            0.01         -21.83    -21.82           0.17          0.55     0.60
- 3:    math         p10           -0.74         -27.12    -27.85           0.31          0.81     0.84
- 4:    math         p90            0.97         -14.44    -13.47           0.26          0.81     0.84
- 5:    read     bajo_n2            0.00           0.09      0.10           0.00          0.00     0.00
- 6:    read       media           -0.87         -26.72    -27.60           0.19          0.58     0.63
- 7:    read         p10           -2.20         -32.69    -34.88           0.38          0.98     1.03
- 8:    read         p90            0.24         -18.01    -17.78           0.26          0.79     0.82
- 9:    scie     bajo_n2            0.01           0.02      0.03           0.00          0.00     0.00
-10:    scie       media           -0.95          -5.96     -6.92           0.19          0.55     0.60
-11:    scie         p10           -2.11         -11.96    -14.07           0.35          0.83     0.86
-12:    scie         p90            0.28          -0.12      0.16           0.25          0.78     0.80
-Linking errors 2015-2025 (added to the s.e. of the total change in the table): math 2.999, read 3.791, science none
-Subperiods, mean, demographic and with parental education:
-       spec       par dominio composicion estructura total
-1: sinpared 2015-2018    math       -0.59       2.81  2.22
-2: sinpared 2015-2018    read       -0.70      -2.56 -3.27
-3: sinpared 2015-2018    scie       -0.71      -1.37 -2.08
-       spec       par dominio composicion estructura  total
-1: sinpared 2018-2022    math       -0.69     -14.09 -14.78
-2: sinpared 2018-2022    read       -0.92      -9.14 -10.07
-3: sinpared 2018-2022    scie       -0.86      -1.45  -2.31
-       spec       par dominio composicion estructura  total
-1: sinpared 2022-2025    math       -1.13      -8.10  -9.22
-2: sinpared 2022-2025    read       -1.60     -12.59 -14.19
-3: sinpared 2022-2025    scie       -1.62      -0.95  -2.56
-       spec       par dominio composicion estructura  total
-1: sinpared 2015-2022    math       -1.20     -11.25 -12.45
-2: sinpared 2015-2022    read       -1.51     -11.60 -13.12
-3: sinpared 2015-2022    scie       -1.53      -2.77  -4.30
-   spec       par dominio composicion estructura total
-1: main 2015-2018    math        1.02       1.20  2.22
-2: main 2015-2018    read        0.84      -4.10 -3.27
-3: main 2015-2018    scie        0.88      -2.96 -2.08
-   spec       par dominio composicion estructura  total
-1: main 2018-2022    math        1.48     -16.26 -14.78
-2: main 2018-2022    read        1.34     -11.40 -10.07
-3: main 2018-2022    scie        1.40      -3.71  -2.31
-   spec       par dominio composicion estructura  total
-1: main 2022-2025    math       -3.45      -5.77  -9.22
-2: main 2022-2025    read       -3.89     -10.31 -14.19
-3: main 2022-2025    scie       -4.13       1.57  -2.56
-   spec       par dominio composicion estructura  total
-1: main 2015-2022    math        2.64     -15.09 -12.45
-2: main 2015-2022    read        2.35     -15.47 -13.12
-3: main 2015-2022    scie        2.35      -6.65  -4.30
+ 1:    math     bajo_n2            0.00           0.09      0.09           0.00          3.00     3.00
+ 2:    math       media           -0.06         -21.76    -21.82           0.17          3.05     3.06
+ 3:    math         p10           -0.84         -27.01    -27.85           0.30          3.11     3.11
+ 4:    math         p90            0.93         -14.39    -13.47           0.27          3.11     3.11
+ 5:    read     bajo_n2            0.01           0.09      0.10           0.00          3.79     3.79
+ 6:    read       media           -0.95         -26.65    -27.60           0.19          3.84     3.84
+ 7:    read         p10           -2.30         -32.59    -34.88           0.38          3.92     3.93
+ 8:    read         p90            0.21         -17.99    -17.78           0.26          3.87     3.88
+ 9:    scie     bajo_n2            0.01           0.02      0.03           0.00          3.03     3.03
+10:    scie       media           -1.04          -5.88     -6.92           0.19          3.08     3.09
+11:    scie         p10           -2.24         -11.83    -14.07           0.35          3.15     3.15
+12:    scie         p90            0.24          -0.07      0.16           0.25          3.13     3.14
+Linking errors 2015-2025 added to the s.e. of the total and within-type changes: math 2.999 read 3.791 scie 3.034 
+Robustness: demographic specification without CRI and USA (covariates below 80% coverage in 2025):
+   dominio est_composicion est_estructura est_total se_composicion se_estructura se_total N_composicion N_estructura N_total
+1:    math           -2.27         -20.22    -22.50           0.12          3.05     3.06            36           36      36
+2:    read           -3.12         -25.49    -28.61           0.15          3.84     3.84            36           36      36
+3:    scie           -3.25          -4.32     -7.57           0.14          3.09     3.09            36           36      36
+Robustness: with parental education, only countries with all covariates at 80% coverage (without CRI, DEU, ISR, LUX, LVA, NZL, USA):
+   dominio est_composicion est_estructura est_total se_composicion se_estructura se_total N_composicion N_estructura N_total
+1:    math            0.57         -22.10    -21.53           0.20          3.06     3.07            31           31      31
+2:    read            0.08         -27.00    -26.91           0.22          3.84     3.85            31           31      31
+3:    scie           -0.06          -6.03     -6.10           0.21          3.09     3.10            31           31      31
+Subperiods, mean (s.e. include the pair's linking error; science has none for 2015-2018, 2018-2022, 2022-2025, 2015-2022):
+       spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: sinpared 2015-2018    math           -0.62           2.84      2.22           0.10          2.40     2.40
+2: sinpared 2015-2018    read           -0.74          -2.53     -3.27           0.13          3.97     3.98
+3: sinpared 2015-2018    scie           -0.74          -1.34     -2.08           0.11          0.55     0.57
+       spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: sinpared 2018-2022    math           -0.69         -14.09    -14.78           0.10          2.31     2.31
+2: sinpared 2018-2022    read           -0.92          -9.14    -10.07           0.12          1.58     1.59
+3: sinpared 2018-2022    scie           -0.86          -1.46     -2.31           0.12          0.58     0.60
+       spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: sinpared 2022-2025    math           -1.16          -8.06     -9.22           0.11          1.35     1.36
+2: sinpared 2022-2025    read           -1.64         -12.55    -14.19           0.14          1.25     1.27
+3: sinpared 2022-2025    scie           -1.66          -0.90     -2.56           0.13          0.60     0.63
+       spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: sinpared 2015-2022    math           -1.22         -11.23    -12.45           0.11          2.80     2.80
+2: sinpared 2015-2022    read           -1.54         -11.58    -13.12           0.13          3.68     3.69
+3: sinpared 2015-2022    scie           -1.54          -2.75     -4.30           0.12          0.58     0.60
+   spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: main 2015-2018    math            0.99           1.23      2.22           0.15          2.39     2.40
+2: main 2015-2018    read            0.80          -4.06     -3.27           0.17          3.97     3.98
+3: main 2015-2018    scie            0.84          -2.92     -2.08           0.16          0.52     0.57
+   spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: main 2018-2022    math            1.49         -16.27    -14.78           0.15          2.30     2.31
+2: main 2018-2022    read            1.34         -11.41    -10.07           0.17          1.57     1.59
+3: main 2018-2022    scie            1.42          -3.73     -2.31           0.16          0.55     0.60
+   spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: main 2022-2025    math           -3.51          -5.72     -9.22           0.16          1.34     1.36
+2: main 2022-2025    read           -3.95         -10.25    -14.19           0.18          1.24     1.27
+3: main 2022-2025    scie           -4.21           1.65     -2.56           0.18          0.58     0.63
+   spec       par dominio est_composicion est_estructura est_total se_composicion se_estructura se_total
+1: main 2015-2022    math            2.61         -15.06    -12.45           0.16          2.79     2.80
+2: main 2015-2022    read            2.32         -15.44    -13.12           0.19          3.68     3.69
+3: main 2015-2022    scie            2.34          -6.64     -4.30           0.18          0.55     0.60
 Countries, mean, demographic, 2015-2025:
     cnt dominio composicion  total share
- 1: AUT    math       -5.27 -19.40  0.27
- 2: CHE    math       -4.72 -21.95  0.21
- 3: DEU    math      -11.30 -42.61  0.27
- 4: LVA    math       -8.24 -21.35  0.39
- 5: NLD    math       -3.99 -29.48  0.14
- 6: PRT    math       -6.03 -31.63  0.19
- 7: AUT    read       -5.75 -17.66  0.33
- 8: CHE    read       -3.51 -22.32  0.16
- 9: DEU    read      -14.92 -43.74  0.34
-10: LVA    read      -17.46 -58.36  0.30
-11: NLD    read       -3.73 -61.72  0.06
-12: PRT    read       -4.36 -36.08  0.12
-13: AUT    scie       -6.72   1.85 -3.64
-14: CHE    scie       -5.20  -4.09  1.27
-15: DEU    scie      -15.30 -23.31  0.66
-16: LVA    scie      -15.94 -22.22  0.72
-17: NLD    scie       -4.52 -23.29  0.19
-18: PRT    scie       -4.86 -19.18  0.25
+ 1: AUT    math       -5.40 -19.40  0.28
+ 2: CHE    math       -4.83 -21.95  0.22
+ 3: DEU    math      -12.39 -42.61  0.29
+ 4: LVA    math       -8.19 -21.35  0.38
+ 5: NLD    math       -4.04 -29.48  0.14
+ 6: PRT    math       -6.09 -31.63  0.19
+ 7: AUT    read       -5.90 -17.66  0.33
+ 8: CHE    read       -3.63 -22.32  0.16
+ 9: DEU    read      -16.15 -43.74  0.37
+10: LVA    read      -17.42 -58.36  0.30
+11: NLD    read       -3.79 -61.72  0.06
+12: PRT    read       -4.39 -36.08  0.12
+13: AUT    scie       -6.85   1.85 -3.71
+14: CHE    scie       -5.34  -4.09  1.30
+15: DEU    scie      -16.66 -23.31  0.71
+16: LVA    scie      -15.93 -22.22  0.72
+17: NLD    scie       -4.59 -23.29  0.20
+18: PRT    scie       -4.91 -19.18  0.26
 Median share of the composition component, countries with a fall of more than 5 points:
    dominio  N mediana
-1:    math 35   0.070
-2:    read 35   0.066
-3:    scie 19   0.194
+1:    math 35   0.073
+2:    read 35   0.065
+3:    scie 19   0.197
 
 ========== Effort: rapid guessing (OECD countries) ==========
           par dominio     muestra  N cambio   se pct_rap_b pct_rap_t paises_caida_menor
- 1: 2015-2025    read       todos 38 -27.58 3.84      6.47      3.87                 NA
- 2: 2015-2025    read sin_rapidos 38 -24.46 3.84      6.47      3.87                 38
- 3: 2015-2025    math       todos 38 -21.86 3.06      3.73      5.33                 NA
- 4: 2015-2025    math sin_rapidos 38 -18.28 3.05      3.73      5.33                 38
- 5: 2015-2025    scie       todos 38  -6.85 0.60      9.98      6.78                 NA
- 6: 2015-2025    scie sin_rapidos 38  -2.94 0.57      9.98      6.78                 36
- 7: 2015-2018    read       todos 38  -3.27 0.60      6.47     19.77                 NA
- 8: 2015-2018    read sin_rapidos 38   3.07 0.58      6.47     19.77                 NA
- 9: 2015-2018    math       todos 38   2.12 0.58      3.73      6.30                 NA
-10: 2015-2018    math sin_rapidos 38   2.97 0.57      3.73      6.30                 NA
-11: 2015-2018    scie       todos 38  -2.02 0.57      9.98      7.70                 NA
-12: 2015-2018    scie sin_rapidos 38  -2.65 0.55      9.98      7.70                 NA
-13: 2018-2022    read       todos 37 -10.08 0.61     19.79      5.79                 NA
-14: 2018-2022    read sin_rapidos 37 -13.21 0.58     19.79      5.79                 NA
-15: 2018-2022    math       todos 37 -14.74 0.57      6.30     13.76                 NA
-16: 2018-2022    math sin_rapidos 37  -6.53 0.55      6.30     13.76                 NA
-17: 2018-2022    scie       todos 37  -2.36 0.60      7.69      4.93                 NA
-18: 2018-2022    scie sin_rapidos 37  -1.28 0.58      7.69      4.93                 NA
-19: 2022-2025    read       todos 37 -14.17 0.64      5.79      3.84                 NA
-20: 2022-2025    read sin_rapidos 37 -14.16 0.61      5.79      3.84                 NA
-21: 2022-2025    math       todos 37  -9.21 0.59     13.76      5.30                 NA
-22: 2022-2025    math sin_rapidos 37 -14.69 0.56     13.76      5.30                 NA
-23: 2022-2025    scie       todos 37  -2.52 0.63      4.93      6.69                 NA
-24: 2022-2025    scie sin_rapidos 37   0.86 0.59      4.93      6.69                 NA
+ 1: 2015-2025    read       todos 38 -27.58 3.84     15.13      8.99                 NA
+ 2: 2015-2025    read sin_rapidos 38 -24.46 3.84     15.13      8.99                 38
+ 3: 2015-2025    math       todos 38 -21.86 3.06      8.75     12.42                 NA
+ 4: 2015-2025    math sin_rapidos 38 -18.28 3.05      8.75     12.42                 38
+ 5: 2015-2025    scie       todos 38  -6.85 3.09      9.99      9.49                 NA
+ 6: 2015-2025    scie sin_rapidos 38  -2.94 3.09      9.99      9.49                 36
+ 7: 2015-2018    read       todos 38  -3.27 3.98     15.13     19.79                 NA
+ 8: 2015-2018    read sin_rapidos 38   3.07 3.97     15.13     19.79                 NA
+ 9: 2015-2018    math       todos 38   2.12 2.40      8.75     12.51                 NA
+10: 2015-2018    math sin_rapidos 38   2.97 2.40      8.75     12.51                 NA
+11: 2015-2018    scie       todos 38  -2.02 0.57      9.99     15.36                 NA
+12: 2015-2018    scie sin_rapidos 38  -2.65 0.55      9.99     15.36                 NA
+13: 2018-2022    read       todos 37 -10.08 1.59     19.81     13.67                 NA
+14: 2018-2022    read sin_rapidos 37 -13.21 1.58     19.81     13.67                 NA
+15: 2018-2022    math       todos 37 -14.74 2.31     12.52     14.64                 NA
+16: 2018-2022    math sin_rapidos 37  -6.53 2.31     12.52     14.64                 NA
+17: 2018-2022    scie       todos 37  -2.36 0.60     15.38     11.64                 NA
+18: 2018-2022    scie sin_rapidos 37  -1.28 0.58     15.38     11.64                 NA
+19: 2022-2025    read       todos 37 -14.17 1.27     13.67      8.93                 NA
+20: 2022-2025    read sin_rapidos 37 -14.16 1.25     13.67      8.93                 NA
+21: 2022-2025    math       todos 37  -9.21 1.36     14.64     12.35                 NA
+22: 2022-2025    math sin_rapidos 37 -14.69 1.34     14.64     12.35                 NA
+23: 2022-2025    scie       todos 37  -2.52 0.63     11.64      9.40                 NA
+24: 2022-2025    scie sin_rapidos 37   0.86 0.59     11.64      9.40                 NA
           par dominio     muestra  N cambio   se pct_rap_b pct_rap_t paises_caida_menor
 Gap between rapid guessers and the other students of their country:
     dominio ciclo paises brecha
- 1:    math  2015     38   43.6
- 2:    math  2018     38   37.7
- 3:    math  2022     37   76.3
- 4:    math  2025     38   97.3
- 5:    read  2015     38   35.7
- 6:    read  2018     38   43.3
- 7:    read  2022     37   90.5
- 8:    read  2025     38  136.8
+ 1:    math  2015     38   45.7
+ 2:    math  2018     38   40.6
+ 3:    math  2022     37   77.0
+ 4:    math  2025     38  105.0
+ 5:    read  2015     38   39.1
+ 6:    read  2018     38   43.4
+ 7:    read  2022     37   97.4
+ 8:    read  2025     38  143.4
  9:    scie  2015     38   45.4
-10:    scie  2018     38   50.0
-11:    scie  2022     37   98.9
-12:    scie  2025     38  121.7
-Share of rapid guessers (%), OECD average:
-   dominio 2015 2018 2022 2025
-1:    math  3.7  6.3 13.8  5.3
-2:    read  6.5 19.8  5.8  3.9
-3:    scie 10.0  7.7  4.9  6.8
+10:    scie  2018     38   51.8
+11:    scie  2022     37  105.4
+12:    scie  2025     38  124.7
+Share of rapid guessers among the students given items in the domain (%), OECD average, and coverage:
+   dominio pct_2015 pct_2018 pct_2022 pct_2025 se_2015 se_2018 se_2022 se_2025 cobertura_2015 cobertura_2018 cobertura_2022 cobertura_2025
+1:    math     8.69    12.52    14.64    12.35    0.11    0.11    0.13    0.14           0.43           0.51           0.94           0.43
+2:    read    15.03    19.81    13.67     8.93    0.14    0.12    0.15    0.12           0.42           1.00           0.43           0.43
+3:    scie     9.90    15.38    11.64     9.40    0.10    0.14    0.14    0.11           1.00           0.51           0.43           0.71
+Change 2015-2025 in that share (percentage points):
+   dominio paises cambio   se paises_sube
+1:    math     37   3.66 0.18          33
+2:    read     37  -6.10 0.18           5
+3:    scie     37  -0.50 0.15          21
 
 ========== Figure 2 and text: share of overperforming students and D* ==========
 Overperformance, baseline - countries: 37 
    dominio share_2015 share_2018 share_2022 share_2025 se_2015 se_2018 se_2022 se_2025
-1:    math      9.267      9.588      7.411      6.849    0.11    0.11    0.09    0.10
-2:    read      9.282      9.624      7.902      6.299    0.11    0.10    0.10    0.09
-3:    scie      9.272      8.402      8.866      8.848    0.10    0.10    0.10    0.11
+1:    math      9.267      9.587      7.415      6.848    0.11    0.11    0.09    0.10
+2:    read      9.283      9.621      7.900      6.297    0.11    0.10    0.10    0.09
+3:    scie      9.271      8.412      8.873      8.858    0.10    0.10    0.10    0.10
 Overperformance, without parental education - countries: 37 
    dominio share_2015 share_2018 share_2022 share_2025 se_2015 se_2018 se_2022 se_2025
-1:    math      9.286      9.955      8.108      7.343    0.12    0.12    0.10    0.10
-2:    read      9.289      9.952      8.568      6.683    0.11    0.10    0.11    0.09
-3:    scie      9.273      8.676      9.555      9.346    0.10    0.10    0.11    0.11
-read : countries with a fall 32 of 37 ; above 10% in 2025: AUS 12, DEU 10.4, GBR 11.5, JPN 11.3, NZL 16.6, USA 15 
-math : countries with a fall 30 of 37 ; above 10% in 2025: CHE 14.5, EST 10.8, GBR 12.3, JPN 18.8, KOR 19, NLD 11.7, NZL 12.1 
-scie : countries with a fall 23 of 37 ; above 10% in 2025: AUS 14.1, AUT 11.1, CAN 12.1, CHE 13, DEU 14.4, EST 12.5, FIN 12.2, GBR 16.4, JPN 17.8, KOR 14.8, NLD 11, NZL 17.8, TUR 12.8, USA 15.8 
+1:    math      9.286      9.951      8.107      7.341    0.12    0.12    0.10    0.10
+2:    read      9.289      9.950      8.567      6.684    0.11    0.10    0.11    0.09
+3:    scie      9.274      8.677      9.559      9.346    0.10    0.10    0.11    0.11
+Change in the overperformance share 2015-2025 (pp), linking error from linking_error_share_imp.csv :
+   dominio s_2015 s_2025 se_2015 se_2025 le_pp cambio se_muestral se_total
+1:    math   9.27   6.85    0.11    0.10  0.43  -2.42        0.15     0.45
+2:    read   9.28   6.30    0.11    0.09  0.52  -2.99        0.14     0.54
+3:    scie   9.27   8.86    0.10    0.10  0.52  -0.41        0.14     0.54
+read : countries with a fall 32 of 37 ; above 10% in 2025: AUS 12.1, DEU 10.3, GBR 11.6, JPN 11.3, NZL 16.6, USA 15 
+math : countries with a fall 30 of 37 ; above 10% in 2025: CHE 14.5, EST 10.8, GBR 12.3, JPN 18.8, KOR 19, NLD 11.7, NZL 12 
+scie : countries with a fall 23 of 37 ; above 10% in 2025: AUS 14.1, AUT 11.2, CAN 12.1, CHE 12.9, DEU 14.4, EST 12.5, FIN 12.2, GBR 16.5, JPN 17.8, KOR 14.8, NLD 11, NZL 17.7, TUR 12.8, USA 15.9 
 Correlation of country changes, baseline vs without parental education:
-read 0.938 
-math 0.94 
-scie 0.923 
+read 0.939 
+math 0.939 
+scie 0.922 
 D*, countries: 36 
    dominio Dstar_2015 Dstar_2018 Dstar_2022 Dstar_2025 se_2015 se_2018 se_2022 se_2025
-1:    math      0.252      0.244      0.279      0.269   0.012   0.012   0.014   0.021
+1:    math      0.252      0.244      0.278      0.268   0.012   0.012   0.014   0.021
 2:    read      0.236      0.230      0.234      0.243   0.008   0.007   0.009   0.010
-3:    scie      0.228      0.220      0.247      0.255   0.011   0.012   0.011   0.010
+3:    scie      0.228      0.219      0.247      0.254   0.011   0.012   0.010   0.010
 Median students per school: 27.29297 
 Reading D* 2025, lowest and highest:
     cnt Dstar
- 1: DNK  0.05
+ 1: DNK  0.06
  2: NOR  0.06
  3: IRL  0.06
  4: FIN  0.07
  5: PRT  0.12
  6: POL  0.36
- 7: TUR  0.40
- 8: SVK  0.40
+ 7: SVK  0.40
+ 8: TUR  0.40
  9: NLD  0.41
 10: CHE  0.41
 11: CZE  0.42
-Reading D* 2025, early-selection systems (age 12 or earlier, OECD 2023b): 0.359 ( 8 ) others: 0.21 ( 28 )
+Reading D* 2025, early-selection systems (age 12 or earlier, OECD 2023b): 0.36 ( 8 ) others: 0.21 ( 28 ); difference 0.15 s.e. 0.022 p 2e-11 
+  same difference, s.e. from the spread across countries (Welch): 0.027 p 1.6e-05 
+Change in D* 2015-2025, OECD average (countries in all four cycles), s.e. from independent samples:
+   dominio D_2015 D_2025 cambio    se
+1:    math  0.252  0.268  0.016 0.024
+2:    read  0.236  0.243  0.007 0.013
+3:    scie  0.228  0.254  0.026 0.014
 Poland, reading D*:
-   ciclo Dstar
-1:  2015  0.14
-2:  2018  0.17
-3:  2022  0.30
-4:  2025  0.36
+   ciclo Dstar    se
+1:  2015 0.140 0.040
+2:  2018 0.172 0.028
+3:  2022 0.300 0.031
+4:  2025 0.361 0.032
+  change 2015-2025: 0.221 s.e. 0.051 
+Mean-shift benchmark: 2025 share if the 2015 distribution moved by the country's change in the mean (%):
+   dominio  N obs_2015 benchmark_2025 obs_2025 paises_obs_mayor
+1:    read 37     9.28           4.97     6.30               32
+2:    math 37     9.27           5.65     6.85               26
+3:    scie 37     9.27           8.05     8.86               26
 
 ========== Table 3: robustness ==========
                           spec dominio s2015 s2025 cambio  N
- 1:                   baseline    math 9.267 6.849 -2.418 37
- 2:                   baseline    read 9.282 6.299 -2.983 37
- 3:                   baseline    scie 9.272 8.848 -0.424 37
- 4: without parental education    math 9.286 7.343 -1.943 37
- 5: without parental education    read 9.289 6.683 -2.606 37
- 6: without parental education    scie 9.273 9.346  0.073 37
- 7:   excluding rapid guessers    math 9.370 7.209 -2.161 37
- 8:   excluding rapid guessers    read 9.388 6.535 -2.853 37
- 9:   excluding rapid guessers    scie 9.381 9.436  0.055 37
+ 1:                   baseline    math 9.267 6.848 -2.419 37
+ 2:                   baseline    read 9.283 6.297 -2.986 37
+ 3:                   baseline    scie 9.271 8.858 -0.414 37
+ 4: without parental education    math 9.286 7.341 -1.946 37
+ 5: without parental education    read 9.289 6.684 -2.606 37
+ 6: without parental education    scie 9.274 9.346  0.073 37
+ 7:   excluding rapid guessers    math 9.370 7.208 -2.163 37
+ 8:   excluding rapid guessers    read 9.390 6.533 -2.857 37
+ 9:   excluding rapid guessers    scie 9.381 9.447  0.066 37
 10:         without imputation    math 8.956 6.629 -2.327 37
 11:         without imputation    read 8.971 6.071 -2.899 37
 12:         without imputation    scie 8.970 8.591 -0.378 37
 Share excluded as rapid guessers in 2025 (%), countries in the overperformance sample:
-   dominio pct  N
-1:    math 5.3 37
-2:    read 3.8 37
-3:    scie 6.7 37
+   dominio pct_todos pct_tomaron  N
+1:    math       5.3        12.3 37
+2:    read       3.8         8.9 37
+3:    scie       6.7         9.4 37
 Correlation of country changes, baseline vs without imputation; countries with a fall without imputation:
 read 0.999 32 
 math 0.999 29 
@@ -229,43 +261,43 @@ Decomposition without imputation (complete cases), demographic, 2015-2025:
 3:    scie       -2.34      -0.72  -3.07
 
 ========== Table 4: countries ==========
-               name read_2015 read_2025 math_2015 math_2025 scie_2015 scie_2025 D_2015 D_2025
- 1:       Australia      12.7      12.0      10.5       8.6      14.1      14.1   0.14   0.14
- 2:         Austria       8.8       5.9      11.2       7.1       9.5      11.1   0.33   0.30
- 3:         Belgium      10.2       6.1      13.3       8.0      10.5       8.8   0.36   0.30
- 4:          Canada      14.7      10.0      13.2       9.4      14.3      12.1   0.16   0.18
- 5:           Chile       3.6       2.1       1.1       0.2       2.1       1.8   0.28   0.30
- 6:        Colombia       1.2       0.7       0.2       0.2       0.5       1.2   0.23   0.29
- 7:      Costa Rica       1.0       0.8       0.3       0.1       0.3       0.6   0.16   0.29
- 8:         Czechia      10.5       6.0      10.6       8.8      10.1       8.7   0.38   0.42
- 9:         Denmark       7.2       4.0       9.5       4.0       8.3       5.3   0.08   0.05
-10:         Estonia      12.1       8.7      12.3      10.8      16.1      12.5   0.17   0.16
-11:         Finland      13.0       6.2       8.5       5.2      14.8      12.2   0.11   0.07
-12:          France      13.8       5.4       9.9       4.1       9.8       8.6   0.31   0.20
-13:         Germany      16.1      10.4      14.6       8.6      15.2      14.4   0.32   0.35
-14:          Greece       4.7       1.4       3.4       1.6       2.8       1.9   0.23   0.20
-15:         Hungary       5.0       3.3       6.8       3.8       5.8       5.7   0.36   0.36
-16:         Iceland       7.0       2.3       8.7       3.0       4.7       3.2   0.08     NA
-17:         Ireland      12.7       9.4       7.8       4.9       8.7       9.0   0.11   0.06
-18:          Israel       9.6       4.8       7.1       3.5       6.4       4.6   0.36   0.29
-19:           Italy      10.1       6.5      12.9       7.0       8.7       7.2   0.29   0.29
-20:           Japan      11.2      11.3      16.8      18.8      16.9      17.8   0.36   0.35
-21:           Korea      13.6       9.9      18.5      19.0      12.5      14.8   0.21   0.16
-22:          Latvia       4.7       2.3       4.1       3.9       5.1       5.2   0.12   0.24
-23:       Lithuania       4.4       3.8       5.2       4.7       4.6       5.6   0.23   0.30
-24:      Luxembourg      13.5       6.4      12.9       7.5      12.8      12.9   0.32     NA
-25:          Mexico       1.2       0.6       1.0       0.2       0.7       0.6   0.18   0.19
-26:     Netherlands      12.1       4.6      14.1      11.7      13.2      11.0   0.45   0.41
-27:     New Zealand      15.1      16.6      10.9      12.1      16.0      17.8   0.16   0.13
-28:          Norway      12.5       5.1       8.4       4.1       8.6       6.1   0.12   0.06
-29:          Poland      11.9       7.8      13.7       8.4      11.5       8.7   0.14   0.36
-30:        Portugal      13.9       5.3      15.3       5.8      14.7       9.0   0.13   0.12
-31: Slovak Republic       4.5       3.4       7.7       7.9       5.1       6.2   0.38   0.40
-32:        Slovenia      10.1       3.3      12.4       4.7      12.7       7.6   0.32   0.24
-33:           Spain       9.6       3.5       8.4       3.9       9.5       6.5   0.10   0.13
-34:          Sweden      10.5       8.4       8.2       6.2       9.6       9.4   0.17   0.18
-35:     Switzerland       9.7       7.5      18.6      14.5      12.6      13.0   0.33   0.41
-36:  T\303\274rkiye       2.2       7.1       2.6       8.8       2.5      12.8   0.37   0.40
-37:  United Kingdom      10.4      11.5       9.4      12.3      13.2      16.4   0.20   0.16
-38:   United States      11.7      15.0       5.5       7.5      11.2      15.8   0.17   0.25
-               name read_2015 read_2025 math_2015 math_2025 scie_2015 scie_2025 D_2015 D_2025
+               name read_2015 read_2025 math_2015 math_2025 scie_2015 scie_2025 D_2015 Dse_2015 D_2025 Dse_2025
+ 1:       Australia      12.7      12.1      10.5       8.6      14.1      14.1   0.14     0.02   0.15     0.02
+ 2:         Austria       8.8       6.0      11.2       7.1       9.5      11.2   0.33     0.03   0.30     0.03
+ 3:         Belgium      10.2       6.1      13.4       8.0      10.5       8.8   0.35     0.02   0.30     0.04
+ 4:          Canada      14.7      10.0      13.3       9.4      14.3      12.1   0.16     0.02   0.18     0.02
+ 5:           Chile       3.6       2.1       1.1       0.2       2.1       1.8   0.28     0.05   0.30     0.07
+ 6:        Colombia       1.2       0.7       0.2       0.2       0.5       1.2   0.23     0.09   0.30     0.12
+ 7:      Costa Rica       1.0       0.8       0.3       0.1       0.3       0.6   0.16     0.14   0.29     0.12
+ 8:         Czechia      10.5       6.0      10.6       8.8      10.1       8.7   0.38     0.04   0.42     0.04
+ 9:         Denmark       7.2       3.9       9.4       4.0       8.2       5.4   0.08     0.04   0.06     0.07
+10:         Estonia      12.1       8.7      12.3      10.8      16.1      12.5   0.16     0.03   0.16     0.04
+11:         Finland      13.0       6.2       8.5       5.2      14.8      12.2   0.11     0.03   0.07     0.03
+12:          France      13.8       5.4       9.9       4.1       9.8       8.6   0.31     0.02   0.20     0.04
+13:         Germany      16.1      10.3      14.5       8.6      15.2      14.4   0.32     0.03   0.35     0.03
+14:          Greece       4.7       1.4       3.4       1.5       2.8       1.9   0.23     0.06   0.20     0.11
+15:         Hungary       5.0       3.3       6.8       3.8       5.8       5.7   0.36     0.04   0.36     0.05
+16:         Iceland       7.0       2.3       8.7       2.9       4.7       3.2   0.08     0.09     NA       NA
+17:         Ireland      12.7       9.4       7.8       5.0       8.7       9.0   0.11     0.02   0.06     0.03
+18:          Israel       9.6       4.8       7.1       3.5       6.5       4.6   0.36     0.03   0.29     0.03
+19:           Italy      10.1       6.5      12.8       7.0       8.7       7.3   0.29     0.02   0.29     0.03
+20:           Japan      11.2      11.3      16.8      18.8      16.9      17.8   0.35     0.03   0.35     0.04
+21:           Korea      13.6       9.9      18.5      19.0      12.5      14.8   0.21     0.03   0.16     0.03
+22:          Latvia       4.7       2.3       4.1       3.9       5.1       5.2   0.12     0.06   0.23     0.11
+23:       Lithuania       4.4       3.8       5.2       4.7       4.6       5.6   0.23     0.05   0.31     0.06
+24:      Luxembourg      13.5       6.3      12.9       7.5      12.8      12.9   0.32     0.02     NA       NA
+25:          Mexico       1.2       0.6       1.0       0.2       0.7       0.6   0.17     0.09   0.19     0.14
+26:     Netherlands      12.1       4.6      14.1      11.7      13.2      11.0   0.45     0.02   0.41     0.03
+27:     New Zealand      15.1      16.6      10.9      12.0      16.0      17.7   0.16     0.03   0.13     0.03
+28:          Norway      12.5       5.1       8.4       4.1       8.6       6.1   0.12     0.03   0.06     0.04
+29:          Poland      11.9       7.8      13.7       8.4      11.5       8.7   0.14     0.04   0.36     0.03
+30:        Portugal      13.8       5.2      15.3       5.8      14.7       9.1   0.13     0.02   0.12     0.05
+31: Slovak Republic       4.5       3.4       7.7       7.9       5.1       6.2   0.39     0.06   0.40     0.04
+32:        Slovenia      10.1       3.3      12.4       4.7      12.7       7.5   0.32     0.06   0.24     0.15
+33:           Spain       9.7       3.5       8.5       3.9       9.5       6.5   0.10     0.03   0.13     0.04
+34:          Sweden      10.5       8.4       8.1       6.2       9.6       9.4   0.17     0.03   0.18     0.04
+35:     Switzerland       9.7       7.5      18.6      14.5      12.6      12.9   0.33     0.03   0.41     0.03
+36:  T\303\274rkiye       2.2       7.1       2.6       8.8       2.5      12.8   0.37     0.09   0.40     0.03
+37:  United Kingdom      10.4      11.6       9.5      12.3      13.2      16.5   0.19     0.03   0.16     0.03
+38:   United States      11.7      15.0       5.5       7.4      11.2      15.9   0.17     0.03   0.26     0.05
+               name read_2015 read_2025 math_2015 math_2025 scie_2015 scie_2025 D_2015 Dse_2015 D_2025 Dse_2025

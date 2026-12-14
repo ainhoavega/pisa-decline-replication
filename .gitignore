@@ -6,3 +6,6 @@ output/rapid/*_students.csv.gz
 *.log
 .Rhistory
 .RData
+*_v1.csv
+data/arm_imp_v1/
+logs/

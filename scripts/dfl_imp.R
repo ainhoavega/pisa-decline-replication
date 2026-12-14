@@ -6,7 +6,7 @@ pares <- lapply(strsplit(strsplit(Sys.getenv("PARES", "2015-2025,2015-2022,2015-
 specs <- strsplit(Sys.getenv("SPECS", "sinpared,main"), ",")[[1]]
 doms <- strsplit(Sys.getenv("DOMS", "scie"), ",")[[1]]; tag <- paste(doms, collapse = "")
 for (sp in specs) for (p in pares) {
-  f <- sprintf("output/tables/dfl_%s_imp_%d_%d_%s%s.csv", sp, p[1], p[2], tag, Sys.getenv("SUF", "")); if (file.exists(f)) next
+  f <- sprintf("output/tables/dfl_%s_imp_%d_%d_%s%s.csv", sp, p[1], p[2], tag, Sys.getenv("SUF", "")); if (file.exists(f) && Sys.getenv("FORCE") != "1") next
   t0 <- Sys.time(); r <- dfl_par(p[1], p[2], dominios = doms, spec = sp, imputar = TRUE)
   if (nrow(r)) fwrite(r, f)
   message(sprintf("DONE %s %d->%d %d filas %d s", sp, p[1], p[2], nrow(r), round(as.numeric(difftime(Sys.time(), t0, units = "secs"))))); gc()

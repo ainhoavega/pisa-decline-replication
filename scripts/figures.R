@@ -3,7 +3,7 @@ if (!nzchar(Sys.getenv("FUNCAS_ROOT"))) Sys.setenv(FUNCAS_ROOT = getwd()); setwd
 suppressPackageStartupMessages({ library(data.table); library(ggplot2); library(ggrepel) })
 dir.create("figures", showWarnings = FALSE)
 O <- fread("config/oecd_flag.csv")[oecd == 1, cnt]
-FONT <- "Liberation Serif"   # metric-compatible with Times New Roman
+FONT <- if (nzchar(Sys.which("fc-list")) && any(grepl("Liberation Serif", system("fc-list", intern = TRUE)))) "Liberation Serif" else "serif"   # Liberation Serif is metric-compatible with Times New Roman
 th <- theme_bw(base_size = 9, base_family = FONT) +
   theme(panel.border = element_rect(colour = "grey40", linewidth = 0.3), panel.grid.minor = element_blank(),
         panel.grid.major.x = element_blank(), panel.grid.major.y = element_line(colour = "grey92", linewidth = 0.25),

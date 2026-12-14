@@ -1,13 +1,15 @@
-dominio,ciclo_a,ciclo_b,le
-math,2015,2018,2.33
-read,2015,2018,3.93
-math,2015,2022,2.74
-math,2018,2022,2.24
-read,2015,2022,3.63
-read,2018,2022,1.47
-math,2015,2025,2.999
-math,2018,2025,2.551
-math,2022,2025,1.220
-read,2015,2025,3.791
-read,2018,2025,1.832
-read,2022,2025,1.094
+dominio,ciclo_a,ciclo_b,le,fuente
+math,2015,2018,2.33,OECD pairwise link error
+read,2015,2018,3.93,OECD pairwise link error
+math,2015,2022,2.74,OECD pairwise link error
+math,2018,2022,2.24,OECD pairwise link error
+read,2015,2022,3.63,OECD pairwise link error
+read,2018,2022,1.47,OECD pairwise link error
+math,2015,2025,2.999,OECD pairwise link error
+math,2018,2025,2.551,OECD pairwise link error
+math,2022,2025,1.220,OECD pairwise link error
+read,2015,2025,3.791,OECD pairwise link error
+read,2018,2025,1.832,OECD pairwise link error
+read,2022,2025,1.094,OECD pairwise link error
+scie,2015,2025,3.034,"approximation: OECD (2026) Table I.A3.1, link error of the science trend over 2015, 2018, 2022 and 2025 (no pairwise value published)"
+scie,2018,2025,4.741,"approximation: OECD (2026) Table I.A3.1, link error of the science trend over 2018, 2022 and 2025 (no pairwise value published)"

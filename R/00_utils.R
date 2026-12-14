@@ -20,3 +20,9 @@ rubin <- function(theta_m, u_m) {
 }
 wmean <- function(x, w) { ok <- !is.na(x) & !is.na(w); sum(x[ok] * w[ok]) / sum(w[ok]) }
 leer_varmap <- function() fread(ruta("config", "varmap.csv"), na.strings = c("", "NA"))
+# Linking error between two cycles for a domain (config/linkerrors.csv); 0 when none is listed.
+link_error <- function(dominio, a, b) {
+  tb <- as.data.frame(data.table::fread(ruta("config", "linkerrors.csv")))
+  x <- tb$le[tb$dominio == dominio & tb$ciclo_a == min(a, b) & tb$ciclo_b == max(a, b)]
+  if (length(x)) x[1] else 0
+}
